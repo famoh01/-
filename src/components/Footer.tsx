@@ -48,9 +48,6 @@ export const Footer: React.FC<FooterProps> = ({ health, onOpenAlerts }) => {
             <a href="#faq" className="transition-colors hover:text-[#F5F3ED]">
               คำถามที่พบบ่อย
             </a>
-            <a href="./landing/" className="transition-colors hover:text-[#F5F3ED]">
-              หน้าแนะนำเว็บไซต์
-            </a>
             <button
               type="button"
               onClick={() => onOpenAlerts("sources")}
